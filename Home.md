@@ -1,5 +1,5 @@
 <h1 align="center">
-  BrayanBot
+  📢 About BrayanBot
   <br>
   <a href="https://zorino.in/discord">
     <img border="0" alt="Discord" src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white">
@@ -14,3 +14,5 @@
 
 BrayanBot servers as base discord.js bot, on which developers can build their own add-ons. It is fully customizable - meaning with add-ons it can be turned into a moderation bot, music bot, ticket bot, and so on! You can enable/disable the features to your liking. It is a self-hosted bot - you need to host and maintain your own instance.
 
+Interested in hosting your own instance, right here right now?
+Follow the [self-hosting](Hosting) steps.
