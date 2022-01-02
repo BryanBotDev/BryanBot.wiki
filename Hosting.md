@@ -99,6 +99,6 @@ And this will run your instance of BrayanBot!
 
 ## ⚙️ Customizing
 
-To see the instructions on customizing BrayanBot, please see the [Customizing](/Hosting) Page of the Wiki.
+To see the instructions on customizing BrayanBot, please see the [Customizing](Hosting) Page of the Wiki.
 
 
