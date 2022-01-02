@@ -3,6 +3,10 @@
 There are currently two ways to self-host BrayanBot.
 
 - [Self-hosting BrayanBot](#self-hosting-brayanbot)
+  - [🛠️ Pre-Installation Steps](#️-pre-installation-steps)
+    - [Setting up a bot application](#setting-up-a-bot-application)
+      - [Creating your bot Account](#creating-your-bot-account)
+      - [Adding the Bot to your Server](#adding-the-bot-to-your-server)
   - [🖥️ Hosting Manually (Recommended)](#️-hosting-manually-recommended)
     - [🚧 Prerequisites](#-prerequisites)
     - [💻 Installation](#-installation)
@@ -11,6 +15,27 @@ There are currently two ways to self-host BrayanBot.
     - [🖥️ Installation](#️-installation)
       - [Building Locally](#building-locally)
       - [Using the Public Image](#using-the-public-image)
+  - [⚙️ Customizing](#️-customizing)
+
+## 🛠️ Pre-Installation Steps
+### Setting up a bot application
+#### Creating your bot Account
+1) Open the [Discord Developer Portal](https://discord.com/developers/applications/me).
+3) Click on the **New Application** button.
+4) Enter a name for your application.
+5) Click the **Create** button. _You can edit your application's **name**, **description** and **avatar** on the same page._
+6) Save the changes if you have made any.
+7) Move to the **Bot** tab on the left panel.
+8) Click on **Add Bot** button on right side then click confirm the window by clicking **Yes, do it!** _In this page, you can change your bot's avatar & username._
+
+#### Adding the Bot to your Server
+- To create an invite link, head back to the [My Apps](https://discord.com/developers/applications/me) page under the **Applications** section, click on your bot application, and open the **OAuth2** page from the left panel.
+
+1. At the bottom of the page, you'll find Discord's OAuth2 URL generator. Select the **bot** and **applications.commands** selections. Once you select the bot option, a list of permissions will appear, then select **Administrator**(Recommended).
+
+2. Grab the link via the **Copy** button and enter it in your browser's URL.
+
+3. Choose the server you want to add it to and click "Authorize". Do note that you'll need the "Manage Server" permission on a server to add your bot there. This should then present you a nice confirmation message:
 
 ## 🖥️ Hosting Manually (Recommended)
 
@@ -65,11 +90,15 @@ Simple as that!
 
 If you wish only to run an instance of the bot without any changes, you may use the official Docker Image
 
-1. `docker pull notashelf/brayanbot`
+1. `docker pull notashelf/brayanbot:latest`
 2. `docker run -t brayanbot`
 
 And this will run your instance of BrayanBot!
 
 > **In the future, you will be able to use docker-compose to take scalability to another level!**
+
+## ⚙️ Customizing
+
+To see the instructions on customizing BrayanBot, please see the [Customizing]() Page of the Wiki.
 
 
