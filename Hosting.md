@@ -90,7 +90,7 @@ Simple as that!
 
 If you wish only to run an instance of the bot without any changes, you may use the official Docker Image
 
-1. `docker pull notashelf/brayanbot:latest`
+1. `docker pull brayanbot/brayanbot:latest`
 2. `docker run -t brayanbot`
 
 And this will run your instance of BrayanBot!
@@ -99,6 +99,6 @@ And this will run your instance of BrayanBot!
 
 ## ⚙️ Customizing
 
-To see the instructions on customizing BrayanBot, please see the [Customizing](Hosting) Page of the Wiki.
+To see the instructions on customizing BrayanBot, please see the [Customizing](Customizing) Page of the Wiki.
 
 
