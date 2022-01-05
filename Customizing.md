@@ -14,3 +14,5 @@ Congratulations! You are now ready to customize your bot.
 ## Customizing
 
 1. ...
+
+> 💡 Ran into a problem? Join our [support server](https://discord.gg/EgeZxGg6ev)
