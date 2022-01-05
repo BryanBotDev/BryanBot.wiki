@@ -1,7 +1,9 @@
 # Customizing BrayanBot [W.I.P]
+
 Interested in developing addons and customizing BrayanBot for your own use case? Great! Here is how:
 
-## Downloading
+## Using the Template
+
 1. Click on **Use this template**.
 2. Name your Repository.
 3. Choose repository's visibility.
@@ -10,4 +12,5 @@ Interested in developing addons and customizing BrayanBot for your own use case?
 Congratulations! You are now ready to customize your bot.
 
 ## Customizing
+
 1. ...

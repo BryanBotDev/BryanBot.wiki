@@ -1,0 +1,23 @@
+
+## About BrayanBot
+- [**Home**](https://github.com/DakshNamdev/BrayanBot/wiki)
+- [**Discord**](https://zorino.in/discord)
+
+---
+
+## Setup
+- [Preinstall]
+- Hosting
+  - [Selfhosting (Recommended)]
+  - Docker
+    - [Building Locally](Docker#building-locally)
+    - [Using Docker-Compose](Docker#using-doccker-compose-recommended)
+    - [Using the Public Image](Docker#using-the-public-image)
+  - [Using Hosting Provider](Provider)
+
+
+## Hacking [WIP]
+
+- [Customizing]()
+- [Third Party Addons]()
+- 
