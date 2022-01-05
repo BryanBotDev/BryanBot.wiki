@@ -6,18 +6,17 @@
 ---
 
 ## Setup
-- [Preinstall]
+- [Preinstall](Preinstall)
 - Hosting
-  - [Selfhosting (Recommended)]
+  - [Selfhosting (Recommended)](Selfhosted)
   - Docker
     - [Building Locally](Docker#building-locally)
     - [Using Docker-Compose](Docker#using-doccker-compose-recommended)
     - [Using the Public Image](Docker#using-the-public-image)
   - [Using Hosting Provider](Provider)
 
-
+--
 ## Hacking [WIP]
 
 - [Customizing]()
 - [Third Party Addons]()
-- 
