@@ -13,7 +13,7 @@
     - [Building Locally](Docker#building-locally)
     - [Using Docker-Compose](Docker#using-doccker-compose-recommended)
     - [Using the Public Image](Docker#using-the-public-image)
-  - [Using Hosting Provider](Provider)
+  - [Using a Hosting Provider](Provider)
 
 ---
 
