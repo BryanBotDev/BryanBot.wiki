@@ -9,7 +9,7 @@
 - [Preinstall](Preinstall)
 - Hosting
   - [Selfhosting (Recommended)](Selfhosted)
-  - Docker
+  - [Using Docker](Docker)
     - [Building Locally](Docker#building-locally)
     - [Using Docker-Compose](Docker#using-doccker-compose-recommended)
     - [Using the Public Image](Docker#using-the-public-image)
