@@ -3,6 +3,9 @@
 
 Hosting the bot on a local machine or a remote server is the recommended way to host the bot. You may choose to use a [Discord Bot Host](Provider) but it will be a lot easier to debug and edit your bot on a local/remote server that you have direct access to.
 
+> P.S: This page assumes that you have already completed the [Pre-Installation Steps](https://github.com/DakshNamdev/BrayanBot/wiki/Preinstall)
+If you haven't, go back and complete them because the bot cannot function without them..
+
 ### 💻 Installation
 
 Now that we have installed the prerequisites, let's clone the source code and move into the bot's directory.
