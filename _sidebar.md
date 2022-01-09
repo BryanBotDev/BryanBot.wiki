@@ -7,7 +7,7 @@
 
 ## Setup
 - [Preinstall](Preinstall)
-- Hosting
+- **Hosting**
   - [Selfhosting (Recommended)](Selfhosted)
   - [Using Docker](Docker)
     - [Building Locally](Docker#building-locally)
@@ -19,5 +19,5 @@
 
 ## Hacking [WIP]
 
-- [Customizing]()
-- [Third Party Addons]()
+- [Customizing](Customizing)
+- [Third Party Addons](Third-Party-Addons)
