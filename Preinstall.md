@@ -8,6 +8,8 @@ If you have decide to self-host BrayanBot, that's great. Self-hosting is the pre
 - [Git](https://git-scm.com/downloads)
 - [NodeJS v16.6.0+](https://nodejs.org/en/)
 - NPM or [Yarn](https://yarnpkg.com/)
+
+If you are using Docker to host Brayanbot, you will also need
 - [Docker](https://docs.docker.com/get-docker/)
 - [Docker-Compose](https://docs.docker.com/compose/install/)
 
