@@ -1,7 +1,7 @@
 
 ## Pre-Installation Instructions
 
-If you have decide to self-host BrayanBot, that's great. Self-hosting is the preferred option. But you will need a few things installed on your device, be it a Windows Desktop or a Raspberry Pi with Archlinux installed on it, for the bot to function. If you are using a [Hosting Provider](), you probably do not need any of those on your device. Instead, grab yourself a nice SFTP client and a nice code editor.
+If you have decide to self-host BrayanBot, that's great. Self-hosting is the preferred option. But you will need a few things installed on your device. First and foremost, a machine to host on; be it a Windows Desktop or a Raspberry Pi with Archlinux installed on it, for the bot to function. If you are using a [Hosting Provider](Provider), you probably do not need any of those on your device. Instead, grab yourself a nice SFTP client and a nice code editor.
 
 ### 🚧 Prerequisites
 
