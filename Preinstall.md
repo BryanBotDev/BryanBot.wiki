@@ -37,4 +37,5 @@ To create an invite link, head back to the [My Apps](https://discord.com/develop
 
 2. Grab the link via the **Copy** button and enter it in your browser's URL.
 
-3. Choose the server you want to add it to and click "Authorize". Do note that you'll need the "Manage Server" permission on a server to add your bot there. This should then present you a nice confirmation message.
+3. Choose the server you want to add it to and click "Authorize". Do note that you'll need the "Manage Server" permission on a server to add your bot there. This should then present you a nice confirmation message. Confirm, and enjoy your new bot.
+
