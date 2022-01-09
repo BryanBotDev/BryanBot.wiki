@@ -1,8 +1,8 @@
 ## 🐋 Docker Installation (Advanced)
 
-Installing on Docker allows you to easily deploy BrayanBot on any machine with ease. If you are planning to scale your server to your needs or to run multiple instances of BrayanBot; Docker is the recommended way.
+Installing on Docker allows you to easily deploy BrayanBot on any machine with ease. If you are planning to scale your server to your needs or to run multiple instances of BrayanBot; Docker is the recommended way. Basic knowledge of Docker is mandatory to use this method.
 
-Make sure that you have read the pre-installation instructions before running BrayanBot on Docker.
+Make sure that you have read the [Pre-Installation Instructions](https://github.com/DakshNamdev/BrayanBot/wiki/Preinstall) before running BrayanBot on Docker.
 
 ### Building Locally
 
