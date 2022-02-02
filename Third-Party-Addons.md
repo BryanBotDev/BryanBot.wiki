@@ -15,6 +15,21 @@ That's all!
 
 ## Developing Your Own Addons
 
-...
+### Prerequistes
+
+* Decent knowledge in JavaScript
+* Determination
+* A functioning brain 
+* Google
+
+### Developing
+
+1. Take a look at [`AddonTemplate.js`](https://github.com/DakshNamdev/BrayanBot/blob/main/AddonTemplate.js)
+2. Write some Javascript code
+3. Run your code
+4. Hope it works
+
+And that's all. You are now a proud BrayanBot Addon Developer!
+
 
 > 💡 Ran into a problem? Join our [support server](https://discord.gg/EgeZxGg6ev)
