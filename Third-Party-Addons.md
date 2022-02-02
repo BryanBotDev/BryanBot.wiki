@@ -15,9 +15,11 @@ That's all!
 
 ## Developing Your Own Addons
 
-### Prerequistes
+You can start developing your own addons (as long as you meet the requirements) in 4 easy steps!
 
-* Decent knowledge in JavaScript
+### Prerequisites 
+
+* Decent knowledge in Decent knowledge of Javascript, NodeJS & DiscordJS
 * Determination
 * A functioning brain 
 * Google
