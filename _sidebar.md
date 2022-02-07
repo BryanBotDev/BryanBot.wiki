@@ -14,6 +14,7 @@
     - [Using Docker-Compose](Docker#using-doccker-compose-recommended)
     - [Using the Public Image](Docker#using-the-public-image)
   - [Using a Hosting Provider](Provider)
+  - [Pterodactyl](Pterodactyl)
 
 ---
 
