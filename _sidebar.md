@@ -1,7 +1,7 @@
 
 ## About BrayanBot
-- [**Home**](https://github.com/DakshNamdev/BrayanBot/wiki)
-- [**Discord**](https://zorino.in/discord)
+- [**Home**](https://github.com/DevAutomating/BrayanBot/wiki)
+- [**Discord**](https://discord.gg/automating)
 
 ---
 
