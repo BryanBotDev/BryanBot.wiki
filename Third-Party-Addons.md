@@ -3,7 +3,7 @@ BrayanBot is fully modular, it allows you to install verified Third-Party Addons
 
 Current Addon Developers:
 
--   Lloyd#4414: [Discord](https://discord.gg/PCNMS37CYk)
+-   This could be you
 
 ## Installing Addons
 
@@ -26,7 +26,7 @@ You can start developing your own addons (as long as you meet the requirements) 
 
 ### Developing
 
-1. Take a look at [`AddonTemplate.js`](https://github.com/DakshNamdev/BrayanBot/blob/main/AddonTemplate.js)
+1. Take a look at [`AddonTemplate.js`](https://github.com/DevAutomating/BrayanBot/blob/main/AddonTemplate.js)
 2. Write some Javascript code
 3. Run your code
 4. Hope it works
@@ -34,4 +34,4 @@ You can start developing your own addons (as long as you meet the requirements) 
 And that's all. You are now a proud BrayanBot Addon Developer!
 
 
-> 💡 Ran into a problem? Join our [support server](https://discord.gg/EgeZxGg6ev)
+> 💡 Ran into a problem? Join our [support server](https://discord.gg/automating)
